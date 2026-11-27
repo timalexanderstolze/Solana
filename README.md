@@ -1,2 +1,2 @@
 # Solana
-HIDL Solana
+HODL Solana
